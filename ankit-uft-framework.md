@@ -433,3 +433,11 @@ Function Excel_Sheet
 	
 End Function
 
+## Data excel
+Page Name	Object Name	Other Parameter	Value	Combined
+Page1	"LOGIN"	"//a[@href='https://retail.onlinesbi.com/retail/login.htm']"		Page1,"LOGIN","//a[@href='https://retail.onlinesbi.com/retail/login.htm']"
+
+## Object excel
+
+Execution	Mode	Browser	Page	Link	WebButton	WebText	WebEdit	WebElement	URL
+Y	Chrome	State Bank of India	State Bank of India	HP_LOGIN_Pers					https://www.onlinesbi.com/
